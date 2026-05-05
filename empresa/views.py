@@ -1,13 +1,12 @@
 from django.urls import reverse_lazy
 from django.shortcuts import redirect, render, get_object_or_404
-from django.views.generic import DetailView, CreateView, UpdateView
+from django.views.generic import DetailView
 from django.contrib.auth.mixins import LoginRequiredMixin
 from django.contrib import messages
 from django.utils import timezone
 from datetime import timedelta
 from .models import Empresa
 from .forms import EmpresaForm, EmpresaEditarForm
-from django.contrib.auth.models import Group
 from django.contrib.auth.decorators import login_required
 from vagas.models import Vaga, Candidatura
 from usuarios.models import UsuarioAdaptado
